@@ -1,0 +1,5 @@
+
+{
+  "name": "Language Learner Assistant",
+  "description": "An application to help users learn new languages by translating words and providing contextual example sentences using the Gemini API."
+}
